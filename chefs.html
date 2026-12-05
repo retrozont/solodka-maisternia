@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Видатні кондитери | Солодка майстерня</title>
+  <meta name="description" content="Марі-Антуан Карем, П’єр Ерме, Домінік Ансель та Аморі Гішон.">
+  <!-- Шрифти Google з підтримкою кирилиці -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <!-- Спільний файл стилів -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== МЕНЮ (однакове на всіх сторінках) ========== -->
+  <header class="header">
+    <nav class="container nav" aria-label="Головне меню">
+      <a class="logo" href="index.html">🧁 Солодка майстерня</a>
+      <ul class="menu">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="recipes.html">Рецепти</a></li>
+        <li><a href="chefs.html" aria-current="page">Кондитери</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="page-title">
+      <h1>Видатні кондитери</h1>
+      <p>Люди, які змінили уявлення про солодке.</p>
+    </section>
+
+    <!-- Картки кондитерів -->
+    <section class="section">
+      <div class="container grid chef-grid">
+        <article class="card chef">
+          <div class="photo" data-icon="👑"><img src="images/careme.jpg" alt="Марі-Антуан Карем" onerror="this.remove()"></div>
+          <div class="card-body">
+            <h2>Марі-Антуан Карем</h2>
+            <p class="years">Франція · 1784–1833</p>
+            <p>Пройшов шлях від бідного хлопчика до «короля кухарів і кухаря королів». Захоплювався архітектурою та створював із цукру й тіста величні композиції.</p>
+            <h3>Досягнення</h3>
+            <ul>
+              <li>Заклав основи французької високої кухні</li>
+              <li>Автор впливових кулінарних книг</li>
+              <li>Працював для Талейрана та європейської знаті</li>
+            </ul>
+          </div>
+        </article>
+        <article class="card chef">
+          <div class="photo" data-icon="🌹"><img src="images/herme.jpg" alt="П’єр Ерме" onerror="this.remove()"></div>
+          <div class="card-body">
+            <h2>П’єр Ерме</h2>
+            <p class="years">Франція · нар. 1961</p>
+            <p>Кондитер у четвертому поколінні, який почав навчання у Гастона Ленотра в 14 років. Відомий сміливими поєднаннями смаків.</p>
+            <h3>Досягнення</h3>
+            <ul>
+              <li>Створив знаменитий десерт «Іспаган»: троянда, лічі та малина</li>
+              <li>Заснував власний дім Pierre Hermé Paris</li>
+              <li>Названий найкращим кондитером світу 2016 року за версією The World’s 50 Best Restaurants</li>
+            </ul>
+          </div>
+        </article>
+        <article class="card chef">
+          <div class="photo" data-icon="🥐"><img src="images/ansel.jpg" alt="Домінік Ансель" onerror="this.remove()"></div>
+          <div class="card-body">
+            <h2>Домінік Ансель</h2>
+            <p class="years">Франція та США</p>
+            <p>Французький кондитер, який відкрив власну пекарню в Нью-Йорку у 2011 році та прославився винахідливими десертами.</p>
+            <h3>Досягнення</h3>
+            <ul>
+              <li>Винайшов кронат — поєднання круасана й пончика (2013)</li>
+              <li>Лауреат премії Фонду Джеймса Бірда (2013)</li>
+              <li>Названий найкращим кондитером світу 2017 року за версією The World’s 50 Best Restaurants</li>
+            </ul>
+          </div>
+        </article>
+        <article class="card chef">
+          <div class="photo" data-icon="🍫"><img src="images/guichon.jpg" alt="Аморі Гішон" onerror="this.remove()"></div>
+          <div class="card-body">
+            <h2>Аморі Гішон</h2>
+            <p class="years">Франція, Швейцарія, США</p>
+            <p>Майстер шоколаду, чиї відео з неймовірними скульптурами переглядають мільйони людей.</p>
+            <h3>Досягнення</h3>
+            <ul>
+              <li>Створює реалістичні шоколадні скульптури</li>
+              <li>Співзасновник школи The Pastry Academy у Лас-Вегасі (2019)</li>
+              <li>Ведучий шоу Netflix «School of Chocolate»</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== ФУТЕР (однаковий на всіх сторінках) ========== -->
+  <footer class="footer">
+    <p class="logo">🍰 Солодка майстерня</p>
+    <p><a href="index.html">Головна</a> <a href="recipes.html">Рецепти</a> <a href="chefs.html">Кондитери</a></p>
+    <p>&copy; 2026 Солодка майстерня. Готуйте з любов’ю!</p>
+  </footer>
+
+</body>
+</html>

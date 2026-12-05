@@ -1,0 +1,251 @@
+/* =========================================================
+   Спільні стилі сайту «Солодка майстерня»
+   ========================================================= */
+
+/* ---------- Кольори та шрифти (змінюйте тут) ---------- */
+:root {
+  --pink: #ff5c9d;
+  --pink-dark: #c2185b;
+  --pink-light: #ffe3ef;
+  --yellow: #ffd93d;
+  --yellow-light: #fff6cc;
+  --text: #33202a;
+  --white: #ffffff;
+  --radius: 24px;
+  --shadow: 0 8px 24px rgba(194, 24, 91, 0.14);
+  --font-title: "Lobster", cursive;
+  --font-text: "Nunito", Arial, sans-serif;
+}
+
+/* ---------- Базові налаштування ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #fffaf0;
+  color: var(--text);
+  font-family: var(--font-text);
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+main { flex: 1; }
+img { max-width: 100%; display: block; }
+a { color: var(--pink-dark); }
+
+h1, h2, h3 {
+  font-family: var(--font-title);
+  font-weight: 400;
+  line-height: 1.25;
+  margin: 0 0 0.6em;
+}
+h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); color: var(--pink-dark); }
+h3 { font-size: 1.5rem; color: var(--pink-dark); }
+
+.container { width: min(1100px, 100% - 32px); margin: 0 auto; }
+.section { padding: 56px 0; }
+.center { text-align: center; }
+
+/* ---------- Меню ---------- */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--pink-light);
+  border-bottom: 4px solid var(--yellow);
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 0;
+}
+.logo {
+  font-family: var(--font-title);
+  font-size: 1.6rem;
+  text-decoration: none;
+}
+.menu { display: flex; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.menu a {
+  display: block;
+  padding: 6px 16px;
+  border-radius: 50px;
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.25s, transform 0.25s;
+}
+.menu a:hover { background: var(--yellow); transform: translateY(-2px); }
+/* Поточна сторінка */
+.menu a[aria-current="page"] { background: var(--yellow); }
+
+/* ---------- Банери ---------- */
+.hero {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 70vh;
+  padding: 60px 16px;
+  text-align: center;
+  /* Верхній шар: світла вуаль, під нею фото, під ним запасний градієнт */
+  background:
+    linear-gradient(rgba(255, 227, 239, 0.45), rgba(255, 246, 204, 0.45)),
+    url("images/banner.jpg") center / cover no-repeat,
+    linear-gradient(135deg, #ffb3d1, #ffe97a);
+}
+.hero-box {
+  max-width: 720px;
+  padding: 36px 28px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.hero h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); color: var(--pink-dark); margin-bottom: 0.3em; }
+
+.page-title {
+  padding: 48px 16px;
+  text-align: center;
+  background: linear-gradient(135deg, var(--pink-light), var(--yellow-light));
+}
+.page-title h1 { font-size: clamp(2.2rem, 6vw, 3.5rem); color: var(--pink-dark); margin-bottom: 0.2em; }
+.page-title p { margin: 0; }
+
+/* ---------- Кнопки ---------- */
+.buttons { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.button {
+  padding: 12px 28px;
+  border-radius: 50px;
+  background: var(--pink-dark);
+  color: var(--white);
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+.button.yellow { background: var(--yellow); color: var(--text); }
+.button:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+
+/* ---------- Картки та сітки ---------- */
+.grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+}
+.card {
+  overflow: hidden;
+  background: var(--white);
+  border: 2px solid var(--pink-light);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover { transform: translateY(-6px); box-shadow: 0 16px 32px rgba(194, 24, 91, 0.22); }
+.card-body { padding: 20px 24px 24px; }
+.card-body > :last-child { margin-bottom: 0; }
+
+/* ---------- Фото ----------
+   Поки файлу немає в папці images, видно градієнт і значок */
+.photo {
+  position: relative;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ffb3d1, #ffe97a);
+}
+.photo::before { content: attr(data-icon); font-size: 4rem; }
+.photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+.card:hover .photo img { transform: scale(1.06); }
+
+/* ---------- Галерея ---------- */
+.gallery figcaption { padding: 12px; text-align: center; font-weight: 700; }
+.gallery { margin: 0; }
+.gallery .card { margin: 0; }
+
+/* ---------- Смуга з кольоровим фоном ---------- */
+.band { background: var(--yellow-light); }
+.narrow { max-width: 780px; }
+
+/* ---------- Рецепти ---------- */
+.recipe {
+  margin-bottom: 40px;
+  scroll-margin-top: 130px; /* щоб меню не закривало заголовок */
+}
+.recipe:hover { transform: translateY(-3px); }
+.recipe-top { display: grid; grid-template-columns: 1fr 1fr; }
+.recipe-top .photo { aspect-ratio: auto; min-height: 280px; }
+.badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; }
+.badges li {
+  padding: 4px 14px;
+  border-radius: 50px;
+  background: var(--yellow);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+.recipe-content {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 32px;
+  padding: 24px;
+}
+.ingredients { padding: 20px; background: var(--pink-light); border-radius: 18px; align-self: start; }
+.ingredients h4, .steps h4 { margin: 0 0 8px; font-size: 1.15rem; }
+.ingredients h4:not(:first-child) { margin-top: 18px; }
+.ingredients ul, .steps ol { margin: 0; padding-left: 20px; }
+.steps li { margin-bottom: 10px; }
+.steps li::marker { color: var(--pink-dark); font-weight: 800; }
+
+/* ---------- Кондитери ---------- */
+.chef .photo { aspect-ratio: 1 / 1; }
+.years { font-weight: 700; margin-top: -8px; }
+.chef ul { padding-left: 20px; }
+
+/* ---------- Футер ---------- */
+.footer {
+  padding: 32px 16px;
+  text-align: center;
+  background: var(--pink-light);
+  border-top: 4px solid var(--yellow);
+}
+.footer p { margin: 4px 0; }
+.footer a { margin: 0 8px; font-weight: 700; }
+
+/* Видимий фокус для навігації з клавіатури */
+a:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+
+/* ---------- Адаптація під планшет і телефон ---------- */
+@media (max-width: 760px) {
+  body { font-size: 16px; }
+  .nav { justify-content: center; }
+  .menu { flex-wrap: wrap; justify-content: center; gap: 4px; }
+  .menu a { padding: 5px 11px; }
+  .section { padding: 36px 0; }
+  .hero { min-height: 60vh; }
+  .recipe-top, .recipe-content { grid-template-columns: 1fr; }
+  .recipe-top .photo { min-height: 0; aspect-ratio: 4 / 3; }
+  .recipe-content { gap: 24px; padding: 16px; }
+}
+
+/* Вимикаємо анімацію, якщо користувач так налаштував пристрій */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* ---------- Кондитери: 2×2 на комп’ютері, 1 колонка на телефоні ---------- */
+.chef-grid { grid-template-columns: repeat(2, 1fr); max-width: 860px; }
+@media (max-width: 640px) {
+  .chef-grid { grid-template-columns: 1fr; }
+}

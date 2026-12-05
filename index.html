@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Головна | Солодка майстерня</title>
+  <meta name="description" content="Сайт про кондитерське мистецтво, рецепти тортів і видатних кондитерів.">
+  <!-- Шрифти Google з підтримкою кирилиці -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <!-- Спільний файл стилів -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== МЕНЮ (однакове на всіх сторінках) ========== -->
+  <header class="header">
+    <nav class="container nav" aria-label="Головне меню">
+      <a class="logo" href="index.html">🧁 Солодка майстерня</a>
+      <ul class="menu">
+        <li><a href="index.html" aria-current="page">Головна</a></li>
+        <li><a href="recipes.html">Рецепти</a></li>
+        <li><a href="chefs.html">Кондитери</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Великий банер (фото: images/banner.jpg) -->
+    <section class="hero">
+      <div class="hero-box">
+        <h1>Солодка майстерня</h1>
+        <p>Світ тортів, тістечок і маленьких щоденних радощів.</p>
+        <div class="buttons">
+          <a class="button" href="recipes.html">Рецепти тортів</a>
+          <a class="button yellow" href="chefs.html">Видатні кондитери</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Розповідь про кондитерське мистецтво -->
+    <section class="section">
+      <div class="container narrow center">
+        <h2>Мистецтво, яке можна скуштувати</h2>
+        <p>Кондитерська справа поєднує точність науки та фантазію художника. Тут важливі грами, градуси й хвилини, але саме уява перетворює борошно, цукор, яйця й масло на свято.</p>
+        <p>Давні солодощі готували з меду, горіхів і фруктів. Згодом поширення цукру та шоколаду подарувало світові нові десерти, а у XIX столітті французькі майстри зробили кондитерство високим мистецтвом. В Україні здавна печуть медяники, пундики й пироги, а Київський торт став одним із символів столиці.</p>
+      </div>
+    </section>
+
+    <!-- Галерея солодощів -->
+    <section class="section band">
+      <div class="container">
+        <h2 class="center">Галерея солодощів</h2>
+        <div class="grid gallery">
+        <figure class="card">
+          <div class="photo" data-icon="🌸"><img src="images/macarons.jpg" alt="Макаруни" onerror="this.remove()"></div>
+          <figcaption>Макаруни</figcaption>
+        </figure>
+        <figure class="card">
+          <div class="photo" data-icon="🧁"><img src="images/cupcakes.jpg" alt="Капкейки" onerror="this.remove()"></div>
+          <figcaption>Капкейки</figcaption>
+        </figure>
+        <figure class="card">
+          <div class="photo" data-icon="🥖"><img src="images/eclairs.jpg" alt="Еклери" onerror="this.remove()"></div>
+          <figcaption>Еклери</figcaption>
+        </figure>
+        <figure class="card">
+          <div class="photo" data-icon="🍫"><img src="images/chocolates.jpg" alt="Шоколадні цукерки" onerror="this.remove()"></div>
+          <figcaption>Шоколадні цукерки</figcaption>
+        </figure>
+        <figure class="card">
+          <div class="photo" data-icon="🍩"><img src="images/donuts.jpg" alt="Пончики" onerror="this.remove()"></div>
+          <figcaption>Пончики</figcaption>
+        </figure>
+        <figure class="card">
+          <div class="photo" data-icon="🍓"><img src="images/tarts.jpg" alt="Ягідні тарти" onerror="this.remove()"></div>
+          <figcaption>Ягідні тарти</figcaption>
+        </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Посилання на інші сторінки -->
+    <section class="section">
+      <div class="container">
+        <h2 class="center">Що далі?</h2>
+        <div class="grid">
+        <article class="card">
+          <div class="photo" data-icon="🎂"><img src="images/recipes-link.jpg" alt="Рецепти тортів" onerror="this.remove()"></div>
+          <div class="card-body center">
+            <h3>Рецепти тортів</h3>
+            <p>Наполеон, Медовик, Київський і чизкейк з покроковими інструкціями.</p>
+            <p><a class="button" href="recipes.html">До рецептів</a></p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="photo" data-icon="👨‍🍳"><img src="images/chefs-link.jpg" alt="Видатні кондитери" onerror="this.remove()"></div>
+          <div class="card-body center">
+            <h3>Видатні кондитери</h3>
+            <p>Майстри, які перетворили десерти на справжнє мистецтво.</p>
+            <p><a class="button" href="chefs.html">Познайомитися</a></p>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== ФУТЕР (однаковий на всіх сторінках) ========== -->
+  <footer class="footer">
+    <p class="logo">🍰 Солодка майстерня</p>
+    <p><a href="index.html">Головна</a> <a href="recipes.html">Рецепти</a> <a href="chefs.html">Кондитери</a></p>
+    <p>&copy; 2026 Солодка майстерня. Готуйте з любов’ю!</p>
+  </footer>
+
+</body>
+</html>
